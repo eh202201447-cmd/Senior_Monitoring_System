@@ -1,0 +1,50 @@
+:root {
+  --page-bg-a: #f5f8ff;
+  --page-bg-b: #f3fbf7;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--page-bg-a) 0%, #fbfcfe 40%, var(--page-bg-b) 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-card {
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(10, 24, 40, 0.08);
+}
+
+.form-title {
+  color: #1b2a4e;
+  letter-spacing: 0.2px;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #d8e3f0;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #2d5a9c;
+  box-shadow: 0 0 0 0.2rem rgba(45, 90, 156, 0.1);
+}
+
+.form-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1b2a4e;
+  margin-bottom: 0.5rem;
+}
+
+.form-control::placeholder {
+  color: #8a98ad;
+  opacity: 0.8;
+}
+
+
